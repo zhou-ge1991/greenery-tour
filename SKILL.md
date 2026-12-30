@@ -4,7 +4,7 @@ display_name: 绿化定妆照
 display_name_en: Greenery Tour
 description: 物业项目绿化"定妆照"交付件制作：从项目施工图蓝图（PDF/DWG）建绿化白模与拍摄机位规划，渲染模拟全景，可选替换现场实景照片，合成单文件离线"XX项目绿化定妆照"3D 看房网页（分区切换、机位热点跳转、手机+PC 通用）。触发词：绿化定妆照、绿化白模、3D看房、景观漫游、机位规划。适用：物业各项目绿化品质展示、样板区定妆、交付预演。
 description_zh: 把项目施工图蓝图变成像中介 3D 看房一样的绿化漫游网页：绿化白模、机位规划、模拟全景渲染，支持实景照片替换，产出单文件离线"XX项目绿化定妆照"HTML，手机电脑通用。
-description_en: Turn landscape construction blueprints into a single-file offline 3D walkthrough HTML ("greenery glamour shot"): white model, camera-spot planning, mock panorama rendering, optional real-photo replacement. Works on phone and desktop.
+description_en: "Turn landscape construction blueprints into a single-file offline 3D walkthrough HTML (greenery glamour shot) - white model, camera-spot planning, mock panorama rendering, optional real-photo replacement. Works on phone and desktop."
 examples_zh:
 - "帮XX项目做绿化定妆照，图纸在桌面《项目施工图蓝图》文件夹"
 - "先出模拟版3D看房给我看效果，实景照片拍好后再替换"
