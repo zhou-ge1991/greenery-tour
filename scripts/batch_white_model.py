@@ -309,7 +309,7 @@ for z in ZONES:
         rm = max(0.25, min(3.2, r * PT_TO_M * 0.7))
         ring = [(xm + rm * math.cos(2 * math.pi * i / 6), ym + rm * math.sin(2 * math.pi * i / 6)) for i in range(6)]
         ob.add_extruded(ring, 0.0, 4.0, "trees")
-    ob.save(os.path.join(OUT, "桂语映月_%s区绿化白模_%s.obj" % (z, STAMP)))
+    ob.save(os.path.join(OUT, "<项目名>_%s区绿化白模_%s.obj" % (z, STAMP)))
 
 # combined OBJ (all zones in shared coordinate frame)
 all_ob = ObjBuilder("# Guiyuyingyue whole site A-E greening white model %s" % STAMP)
@@ -338,7 +338,7 @@ with open(os.path.join(OUT, "white_model.mtl"), "w", encoding="utf-8") as f:
     f.write("newmtl ground\nKd 0.92 0.93 0.92\nnewmtl water\nKd 0.05 0.70 0.90\nnewmtl building\nKd 0.85 0.85 0.85\nnewmtl trees\nKd 0.20 0.65 0.40\n")
 
 # CSV (all viewpoints)
-csv_path = os.path.join(OUT, "桂语映月_五区点位规划表_%s.csv" % STAMP)
+csv_path = os.path.join(OUT, "<项目名>_五区点位规划表_%s.csv" % STAMP)
 with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
     w = csv.writer(f)
     w.writerow(["分区", "机位编号", "机位名称", "图面X(pt)", "图面Y(pt)", "模型X(m)", "模型Y(m)",
@@ -370,7 +370,7 @@ with open(os.path.join(OUT, "white_model_data.json"), "w", encoding="utf-8") as 
 print("JSON saved", flush=True)
 
 html = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>桂语映月大区绿化白模与点位规划 v2</title>
+<title>大区绿化白模与点位规划（示范项目版）</title>
 <style>
 :root{--green:#009B4E;--bg:#f4f7f4;--ink:#1b2a20;--line:#d7e2d9}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei",system-ui,sans-serif}
@@ -471,7 +471,7 @@ document.getElementById('reset').onclick=()=>{ang=-0.62;pitch=0.52;scale=1.0;dra
 ['l_ground','l_water','l_building','l_trees','l_vp'].forEach(id=>document.getElementById(id).onchange=draw);
 img.onload=draw;window.addEventListener('resize',resize);resize();setZone('A');
 </script></body></html>""".replace("__PAYLOAD__", json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
-html_path = os.path.join(OUT, "桂语映月_大区白模与点位规划_%s.html" % STAMP)
+html_path = os.path.join(OUT, "<项目名>_大区白模与点位规划_%s.html" % STAMP)
 with open(html_path, "w", encoding="utf-8") as f:
     f.write(html)
 print("HTML saved", html_path, round(os.path.getsize(html_path) / 1024 / 1024, 2), "MB", flush=True)
